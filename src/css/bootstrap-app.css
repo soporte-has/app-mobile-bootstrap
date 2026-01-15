@@ -43,6 +43,63 @@
   body.app-mobile::-webkit-scrollbar {
     display: none;          
   }
+
+  /* ajustes para controles especificos sin depender del body */
+  .app-mobile .btn-close {
+    width: 24px;
+    height: 24px;
+  }
+  .app-mobile .modal-content {
+    border-radius: 14px;
+  }
+  .app-mobile .modal-header,
+  .app-mobile .modal-footer {
+    border: none;
+    padding: 1rem 1.5rem;
+  }
+  .app-mobile .modal-body {
+    padding: 1rem 1.5rem;
+  }
+  .app-mobile .list-group-item {
+    border: none;
+    border-bottom: 1px solid #e5e5ea;
+    padding: 0.75rem 1rem;
+  }
+  .app-mobile .list-group-item:last-child {
+    border-bottom: none;
+  }
+  .app-mobile .dropdown-menu {
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  }
+
+  /* ajustes para formularios */
+  .app-mobile .input-group-text {
+    border-radius: 12px 0 0 12px;
+    border: 1px solid #d1d1d6;
+    background-color: #f2f2f7;
+  }
+  .app-mobile .input-group .form-control {
+    border-radius: 0 12px 12px 0;
+    border: 1px solid #d1d1d6;
+  }
+  .app-mobile .input-group .form-control:focus {
+    box-shadow: none;
+    border-color: var(--bs-primary);
+  }
+  .app-mobile .form-control:focus {
+    box-shadow: none;
+    border-color: var(--bs-primary);
+  }
+  .app-mobile .form-select {
+    border-radius: 12px;
+    border: 1px solid #d1d1d6;
+    padding: 0.75rem;
+  }
+  .app-mobile .form-select:focus {
+    box-shadow: none;
+    border-color: var(--bs-primary);
+  }
 }
 
 @media (min-width: 769px) {

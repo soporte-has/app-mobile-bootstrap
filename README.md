@@ -1,6 +1,6 @@
-# Proyecto App iOS con Bootstrap
+# Proyecto App Mobile con Bootstrap
 
-Este proyecto demuestra cómo extender **Bootstrap 5** con un tema **flat estilo iOS**, activable mediante una clase (`.app-mobile`).  
+Este proyecto demuestra cómo extender **Bootstrap 5** con un tema **flat**, activable mediante una clase (`.app-mobile`).  
 Incluye formularios de **login** y **registro**, un **switch en la navbar** para alternar entre modo app y modo estándar, y estilos responsivos que se aplican solo en pantallas móviles.
 
 ---
@@ -19,8 +19,8 @@ Incluye formularios de **login** y **registro**, un **switch en la navbar** para
 ## Instalación
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/usuario/mi-app-ios.git
-   cd mi-app-ios
+   git clone https://github.com/soporte-has/app-mobile-bootstrap.git
+   cd app-mobile-bootstrap
     ```
 
 2. Instala las dependencias:
