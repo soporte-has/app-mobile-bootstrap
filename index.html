@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CONFIO CARE</title>
+  <!-- Bootstrap -->
+  <link href="./node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tema iOS -->
+  <link href="./src/css/bootstrap-app.css" rel="stylesheet">
+</head>
+<body class="app-mobile">
+  <nav class="navbar navbar-light d-flex justify-content-between align-items-center">
+    <div class="navbar-brand d-flex align-items-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" class="me-2" aria-hidden="true" focusable="false">
+            <!-- cabeza -->
+            <circle cx="12" cy="9" r="2.5" fill="currentColor"/>
+            <!-- cuerpo -->
+            <path d="M5 20c1.5-4 5.5-4 7-4s5.5 0 7 4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- gorro -->
+            <rect x="6.2" y="2.8" width="11.6" height="3" rx="0.6" fill="currentColor"/>
+            <!-- cruz en el gorro -->
+            <rect x="11" y="3.5" width="2" height="1" rx="0.2" fill="#fff"/>
+            <rect x="10.5" y="3" width="1" height="3" rx="0.2" fill="#fff"/>
+        </svg>
+        <span>CONFIO CARE</span>
+    </div>
+    <!-- Switch para cambiar modo -->
+    <div class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="modeSwitch" checked>
+      <label class="form-check-label" for="modeSwitch">Modo App</label>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <!-- Login -->
+    <div class="card p-4 mb-4">
+      <h4 class="text-center mb-4">Iniciar Sesión</h4>
+      <form>
+        <div class="mb-3">
+          <label for="emailLogin" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="emailLogin" placeholder="ejemplo@correo.com">
+        </div>
+        <div class="mb-3">
+          <label for="passwordLogin" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="passwordLogin" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Entrar</button>
+      </form>
+    </div>
+
+    <!-- Registro -->
+    <div class="card p-4">
+      <h4 class="text-center mb-4">Registro</h4>
+      <form>
+        <div class="mb-3">
+          <label for="nameRegister" class="form-label">Nombre completo</label>
+          <input type="text" class="form-control" id="nameRegister" placeholder="Tu nombre">
+        </div>
+        <div class="mb-3">
+          <label for="emailRegister" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="emailRegister" placeholder="ejemplo@correo.com">
+        </div>
+        <div class="mb-3">
+          <label for="passwordRegister" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="passwordRegister" placeholder="••••••••">
+        </div>
+        <div class="mb-3">
+          <label for="confirmPassword" class="form-label">Confirmar contraseña</label>
+          <input type="password" class="form-control" id="confirmPassword" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Registrarse</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="./src/js/app.js"></script>
+</body>
+</html>
